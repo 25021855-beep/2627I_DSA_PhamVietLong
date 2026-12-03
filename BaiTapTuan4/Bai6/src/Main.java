@@ -1,4 +1,4 @@
-import java.io.*;
+
 import java.util.*;
 
 public class Main {
@@ -31,5 +31,6 @@ public class Main {
             ar[i]=in.nextInt();
         }
         insertionSort(ar);
+        in.close();
     }
 }
